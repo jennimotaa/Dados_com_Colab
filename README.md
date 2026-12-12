@@ -1,9 +1,5 @@
 # 📊 Portfólio de Análise de Dados & Educação | Carrie Mota
 
-![Status](https://shields.io)
-![Python](https://shields.io)
-![Google Colab](https://shields.io)
-![Foco](https://shields.io)
 
 Olá! Seja muito bem-vindo(a) ao meu repositório central de estudos, projetos e materiais didáticos voltados para **Ciência e Análise de Dados**.
 
@@ -57,6 +53,6 @@ Todos os arquivos foram desenvolvidos para rodar diretamente na nuvem, sem neces
 
 Fique à vontade para explorar os códigos, deixar uma ⭐ no repositório se algum material ajudou nos seus estudos ou entrar em contato para trocarmos ideias sobre **Dados, Educação e Tecnologia**!
 
-[![LinkedIn](https://shields.io)](https://linkedin.com)
+[![LinkedIn](https://shields.io)](https://linkedin.com/jenniffermota)
 [![Gmail](https://shields.io)](mailto:carriejennifferalves@gmail.com)
-[![GitHub](https://shields.io)](https://github.com)
+[![GitHub](https://shields.io)](https://github.com/jennimotaa)
