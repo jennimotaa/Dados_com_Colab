@@ -1,5 +1,6 @@
 # 📊 Portfólio de Análise de Dados & Educação | Carrie Mota
 
+`🟢 Status: Em constante atualização` • `🐍 Python` • `📓 Google Colab` • `🎓 Dados & Educação`
 
 Olá! Seja muito bem-vindo(a) ao meu repositório central de estudos, projetos e materiais didáticos voltados para **Ciência e Análise de Dados**.
 
@@ -33,10 +34,10 @@ Abaixo está o catálogo organizado de todos os notebooks `.ipynb` disponíveis 
 
 ## 🛠️ Stack Tecnológica
 
-* **Linguagens & Bibliotecas:** Python (Pandas, NumPy, Matplotlib, Seaborn), SQL.
-* **Ambiente & BI:** Google Colab, Power BI, Excel Avançado.
-* **Desenvolvimento & Low-Code:** HTML5, CSS3, JavaScript, PHP, Power Apps, Power Automate.
-* **Design & UX:** Photoshop, Illustrator, Canva, WordPress.
+* **Linguagens & Bibliotecas:** `Python` `Pandas` `NumPy` `Matplotlib` `Seaborn` `SQL`
+* **Ambiente & BI:** `Google Colab` `Power BI` `Excel Avançado`
+* **Desenvolvimento & Low-Code:** `HTML5` `CSS3` `JavaScript` `PHP` `Power Apps` `Power Automate`
+* **Design & UX:** `Photoshop` `Illustrator` `Canva` `WordPress`
 
 ---
 
@@ -53,6 +54,6 @@ Todos os arquivos foram desenvolvidos para rodar diretamente na nuvem, sem neces
 
 Fique à vontade para explorar os códigos, deixar uma ⭐ no repositório se algum material ajudou nos seus estudos ou entrar em contato para trocarmos ideias sobre **Dados, Educação e Tecnologia**!
 
-[![LinkedIn](https://shields.io)](https://linkedin.com/jenniffermota)
-[![Gmail](https://shields.io)](mailto:carriejennifferalves@gmail.com)
-[![GitHub](https://shields.io)](https://github.com/jennimotaa)
+* 💼 **LinkedIn:** [https://linkedin.com](https://linkedin.com/jenniffermota)
+* 📧 **E-mail:** [carriejennifferalves@gmail.com](mailto:carriejennifferalves@gmail.com)
+* 🐙 **GitHub:** [https://github.com](https://github.com/jennimotaa)
